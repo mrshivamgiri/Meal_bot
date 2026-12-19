@@ -3,7 +3,7 @@
 # tag mutability (even rare on official images) can't invalidate a
 # reproducible build. To bump, `docker pull python:<new-tag>` and copy
 # the digest from `docker image inspect --format '{{index .RepoDigests 0}}'`.
-FROM python:3.16.0a2-slim@sha256:62de2628c6fb67671f1c6753e2227b2d65f0eef87bb59f14e09257acd44390c6
+FROM python:3.16.0a3-slim@sha256:260728a51bec4cf33dcc80cabee12eca6b392aefc56bc576c1b12dc9835ed898
 
 WORKDIR /app
 
